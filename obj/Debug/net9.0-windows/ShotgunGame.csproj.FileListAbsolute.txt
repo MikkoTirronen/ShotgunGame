@@ -1,0 +1,14 @@
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\bin\Debug\net9.0-windows\ShotgunGame.exe
+C:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\bin\Debug\net9.0-windows\ShotgunGame.deps.json
+C:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\bin\Debug\net9.0-windows\ShotgunGame.runtimeconfig.json
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\bin\Debug\net9.0-windows\ShotgunGame.dll
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\bin\Debug\net9.0-windows\ShotgunGame.pdb
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.AssemblyInfoInputs.cache
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.AssemblyInfo.cs
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.csproj.CoreCompileInputs.cache
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.dll
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\refint\ShotgunGame.dll
+c:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.pdb
+C:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ShotgunGame.genruntimeconfig.cache
+C:\Users\MIKKSTER\Desktop\csharp\ShotgunGame\obj\Debug\net9.0-windows\ref\ShotgunGame.dll
